@@ -1,0 +1,32 @@
+.card {
+  background-color: #FEFBFF;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 12px rgba(205, 172, 16, 0.2);
+  max-width: 500px;
+  margin: 20px auto;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(205, 172, 16, 0.3);
+}
+
+.title {
+  font-size: 24px;
+  margin-bottom: 12px;
+  color: #CDAC10;
+}
+
+.info {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.description {
+  margin-top: 12px;
+  font-size: 15px;
+  color: #555;
+}

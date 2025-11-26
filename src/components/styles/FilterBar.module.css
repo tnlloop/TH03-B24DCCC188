@@ -1,0 +1,21 @@
+.container {
+  display: flex;
+  gap: 12px;
+  margin: 16px 0;
+  flex-wrap: wrap;
+}
+
+.select, .input {
+  padding: 10px 14px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  transition: all 0.2s;
+  background-color: #FEFBFF;
+}
+
+.select:focus, .input:focus {
+  outline: none;
+  border-color: #CDAC10;
+  box-shadow: 0 0 8px rgba(205, 172, 16, 0.5);
+}

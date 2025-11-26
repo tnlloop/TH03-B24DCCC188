@@ -1,0 +1,11 @@
+:root {
+  --primary-color: #CDAC10;
+  --bg-color: #FEFBFF;    
+  --text-color: #333333;
+  --text-muted: #555555;
+  --border-radius: 12px;
+  --transition: all 0.3s ease;
+  --box-shadow-light: 0 4px 20px rgba(0,0,0,0.05);
+  --box-shadow-hover: 0 12px 30px rgba(205,172,16,0.25);
+  --font-family: 'Inter', 'Segoe UI', sans-serif;
+}

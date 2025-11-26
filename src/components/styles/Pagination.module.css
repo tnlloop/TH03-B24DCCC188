@@ -1,0 +1,34 @@
+.container {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.page, .nav {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: #FEFBFF;
+  color: #CDAC10;
+  font-weight: 500;
+  transition: all 0.2s;
+}
+
+.page:hover, .nav:hover {
+  background-color: #CDAC10;
+  color: #FEFBFF;
+}
+
+.active {
+  background-color: #CDAC10;
+  color: #FEFBFF;
+  font-weight: 700;
+}
+
+.nav:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
